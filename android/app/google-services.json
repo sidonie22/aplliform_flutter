@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "980118758420",
+    "project_id": "appliform-90290",
+    "storage_bucket": "appliform-90290.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980118758420:android:bba9db65da52831ca1f301",
+        "android_client_info": {
+          "package_name": "com.example.appliform_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2aOLMaPuJ0gEiosnr5bnRFR7Q1BM5-24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
